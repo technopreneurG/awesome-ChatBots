@@ -24,6 +24,7 @@
 * [TextRazor](https://www.textrazor.com/) - The Natural Language Processing API
 * [Text Analytics](https://www.meaningcloud.com/) - MeaningCloud text mining solutions
 * [VIV](http://viv.ai/)
+* [Atendente24h](https://atendente24h.com/) - Brazilian SaaS WhatsApp chatbot using native Anthropic Claude AI. Done-for-you setup in 5 minutes, no flow diagram. 1,354 active Brazilian businesses.
 
 ## Messaging platforms open for bot development
 
