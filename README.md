@@ -44,4 +44,5 @@
 
 ## Chatbot Directory
 * [Microsoft Bot Directory](https://bots.botframework.com/)
+- [ToolMagpie](https://toolmagpie.com) - Live-verified directory of AI agents (customer service, sales, coding, MCP servers, automation) that auto-flags dead tools, with side-by-side comparisons and honest pricing.
 * [Botlist](https://botlist.co/) - An App Store For Bots
