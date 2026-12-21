@@ -45,3 +45,5 @@
 ## Chatbot Directory
 * [Microsoft Bot Directory](https://bots.botframework.com/)
 * [Botlist](https://botlist.co/) - An App Store For Bots
+
+* [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based chatbot, no AI or language model, learns from conversation
