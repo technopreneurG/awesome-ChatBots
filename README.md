@@ -20,6 +20,7 @@
 * [Lexalytics](https://www.lexalytics.com/) - SaaS & On-premise Text Analytics Software
 * [Microsoft Bot Framework](https://dev.botframework.com/)
 * [Reply.ai](https://www.reply.ai/) - Enterprise bot solution with a human touch
+* [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; Seb AI Studio; API available. All models trained by Seb AI Inc.
 * [Sequel](https://www.onsequel.com/) - bot platform for messengers
 * [TextRazor](https://www.textrazor.com/) - The Natural Language Processing API
 * [Text Analytics](https://www.meaningcloud.com/) - MeaningCloud text mining solutions
